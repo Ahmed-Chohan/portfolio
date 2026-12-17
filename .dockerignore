@@ -1,7 +1,6 @@
 .git
 *.pem
 **/*.pem
-*.key
 **/*.key
 .env
 **/.env
